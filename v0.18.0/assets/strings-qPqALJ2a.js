@@ -1,0 +1,1 @@
+function e(e,t){return e===t?0:e<t?-1:1}var t=/i\u0307/g;function n(e){return e.toLowerCase().replace(t,`i`).replaceAll(`ı`,`i`)}export{n,e as t};

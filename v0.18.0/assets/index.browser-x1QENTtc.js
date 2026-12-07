@@ -1,0 +1,1 @@
+import{i as e,t}from"./index.browser-CVvvDT_X.js";import"./sdk-DpdnIwZc.js";export{t as EventStreamSerde,e as eventStreamSerdeProvider};

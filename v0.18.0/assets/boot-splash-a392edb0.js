@@ -1,0 +1,1 @@
+(function(){function e(e,t){return e===`dark`||e===`light`?e:t?`dark`:`light`}function t(e){document.documentElement.dataset.theme=e,document.documentElement.style.colorScheme=e}function n(){try{return localStorage.getItem(`open-pencil:theme`)}catch{return null}}t(e(n(),matchMedia(`(prefers-color-scheme: dark)`).matches))})();

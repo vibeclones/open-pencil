@@ -1,0 +1,1 @@
+import{n as e}from"./vectors-BPRa8cEb.js";export{e as vectorElementWith};

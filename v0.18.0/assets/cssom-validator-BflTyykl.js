@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-aKtaBQYM.js";import{t}from"./validate-Cj5jlz5n.js";import{t as n}from"./lib-PVT8RCrb.js";var r=e(n(),1),i=t(e=>r.parse(e));export{i as tokenValidator};

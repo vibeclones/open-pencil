@@ -1,0 +1,1 @@
+import{n as e}from"./dist-BIZG6biw.js";export{e as javascript};
