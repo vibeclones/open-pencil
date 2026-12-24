@@ -1,0 +1,1 @@
+import{n as e}from"./dist-DJ23Irt_.js";export{e as javascript};

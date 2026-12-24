@@ -1,0 +1,1 @@
+import{T as e}from"./fields-PE7E9-5i.js";import{T as t,w as n,x as r}from"./model-D7BpqW1v.js";function i(){return{duration:.3,easing:e(`OUT_CUBIC`)}}function a(e,n,r){return n.transition&&t(e,n.transition,r)}function o(e){return e.transition?n(e.transition):[]}function s(e,t){return e.transition?{...e,transition:r(e.transition,t)}:e}export{o as i,s as n,a as r,i as t};

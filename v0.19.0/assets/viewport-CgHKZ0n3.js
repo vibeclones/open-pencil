@@ -1,0 +1,1 @@
+import{$t as e,n as t,tn as n}from"./fields-PE7E9-5i.js";function r(n){return e(n.pluginData,t.webPage)??null}function i(e,r){return n(e.pluginData,t.webPage,r??void 0)}var a={width:1440,height:900};export{r as n,i as r,a as t};

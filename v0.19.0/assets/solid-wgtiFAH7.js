@@ -1,0 +1,1 @@
+function e(e){return{color:{...e,a:1},opacity:e.a}}function t(e){return{r:e.color.r,g:e.color.g,b:e.color.b,a:e.opacity}}export{e as n,t};

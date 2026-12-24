@@ -1,0 +1,1 @@
+function e(){return`window`in globalThis&&`__TAURI_INTERNALS__`in globalThis.window}export{e as t};

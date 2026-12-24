@@ -1,0 +1,1 @@
+import{t as e}from"./srgb-uWTNrosb.js";export{e as graphInSRGB};

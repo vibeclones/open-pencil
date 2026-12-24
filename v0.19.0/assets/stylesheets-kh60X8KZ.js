@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper-B0lckOUZ.js";var t=e=>import.meta.resolve(`tailwindcss/${e}`);async function n(n){let r=n.endsWith(`.css`)?n:`${n}.css`,{readFile:i}=await e(async()=>{let{readFile:e}=await import(`node:fs/promises`);return{readFile:e}},[]);return i(new URL(t(r)),`utf8`)}export{n as t};

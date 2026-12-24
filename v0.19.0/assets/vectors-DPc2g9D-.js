@@ -1,0 +1,1 @@
+import{n as e}from"./vectors-BYSUxpaE.js";export{e as vectorElementWith};

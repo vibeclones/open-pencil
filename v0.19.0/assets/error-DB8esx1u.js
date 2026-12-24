@@ -1,0 +1,1 @@
+var e=class extends Error{name=`ValidationError`;issues;invalidData;constructor(e){super(e.message,e),this.issues=e.issues,this.invalidData=e.invalidData}};export{e as t};
